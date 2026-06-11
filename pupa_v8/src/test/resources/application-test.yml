@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    # URL, username, password переопределяются через @DynamicPropertySource в тестах
+    url: jdbc:postgresql://localhost:5432/masterclass
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+app:
+  jwt:
+    secret: test-secret-key-at-least-32-characters-long
+  demo:
+    enabled: true   # нужны demo@example.com / admin@example.com для интеграционных тестов
+  rutube:
+    mock-search: true
+    search-base-url: https://rutube.ru/api/search/video/
+
+logging:
+  level:
+    root: WARN
+    com.masterclass: INFO
