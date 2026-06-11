@@ -6,6 +6,11 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+      </profile>
+      <profile name="Annotation profile for MasterClass Platform" enabled="true">
+        <sourceOutputDir name="pupa_v8/target/generated-sources/annotations" />
+        <sourceTestOutputDir name="pupa_v8/target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
         <module name="masterclass-platform" />
       </profile>
     </annotationProcessing>
